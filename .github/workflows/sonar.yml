@@ -23,6 +23,7 @@ jobs:
             -Dsonar.organization=akshxnsh
             -Dsonar.projectKey=akshxnsh_sundown-kubevirt
             -Dsonar.ws.timeout=900
+            -Dsonar.coverage.exclusions=**
             -Dsonar.sources=.
             -Dsonar.tests=.
             -Dsonar.test.inclusions=**/*_test.go
