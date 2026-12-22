@@ -36,3 +36,5 @@ func ImageHashLabelValue(image string) string {
 	sum := sha256.Sum256([]byte(image))
 	return fmt.Sprintf("%x", sum)[:32]
 }
+
+// Temporary line to try the SonarQube scan on a pull request.
